@@ -4,7 +4,7 @@ An interactive dashboard on how Indian governments pay farmers to change the way
 
 **Main finding:** of the 122 schemes reviewed, none pays farmers a fixed cash amount for AWD.
 
-Open `index.html` in a browser. Nothing needs installing.
+**[Open the live dashboard](https://mayankmajoka2000-tech.github.io/rice-transition-money-map/)**, or download `index.html` and open it in a browser. Nothing needs installing.
 
 The income gap and carbon income figures come from a separate research study and are illustrative. They are not official rates.
 
@@ -21,7 +21,7 @@ The income gap and carbon income figures come from a separate research study and
 | All schemes | Search and download the full list |
 | Verify | Record checks on the 41 schemes that still need one |
 
-Verify saves shared entries only in the Claude artifact version. In this file it shows the list, but nothing can be saved.
+Verify saves shared entries only in the Claude artifact version. On the live link and in this file it shows the list, but nothing can be saved.
 
 ## Versions
 
