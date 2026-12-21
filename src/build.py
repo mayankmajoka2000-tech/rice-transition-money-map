@@ -55,12 +55,13 @@ if len(sys.argv)==3:
 data=json.load(open(root+'/data/base.json'))
 # later corrections to single schemes, kept apart from the workbook
 for i,u in json.load(open(root+'/data/updates.json')).items():
-  s=next(x for x in data['schemes'] if x['i']==i); s['l']+=u.pop('add',[]); s.update(u)
+  s=next(x for x in data['schemes'] if x['i']==i); s['l']=[x for x in s['l'] if x not in u.get('drop',[])]+u.pop('add',[]); u.pop('drop',0); s.update(u)
 # state context: rice area, irrigation, groundwater
 f=lambda v:float(v) if v else None
 ctx={r['state']:[f(r['rice_area_mha']),f(r['rice_irrigated_pct_2023_24']),f(r['groundwater_extraction_pct_2025']),f(r['rice_yield_kg_ha']),r['rice_year']] for r in csv.DictReader(open(root+'/data/state_context.csv'))}
 assert set(ctx)==set(data['states'])
 data['ctx']=ctx
+data['ev']=list(csv.DictReader(open(root+'/data/evidence.csv')))
 # plain copy of the schemes for spreadsheets
 K=dict(i='id',p='place',s='scheme',a='status',g='what_it_gives',h='how_it_helps',e='who_can_apply',d='documents',o='how_to_apply',r='results',w='watch',q='proof',y='data_as_of',t='practice_tags',l='sources')
 Q=dict(o='Official',v='Official, part to verify',n='News or mixed',x='Not confirmed')

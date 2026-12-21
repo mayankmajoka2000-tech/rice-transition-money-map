@@ -1,12 +1,12 @@
 # Rice transition money map
 
-An interactive dashboard on how Indian governments pay farmers to change the way they grow rice. It covers 122 central and state schemes, the income gap in the first years, carbon credits, and the cost of a state payment for AWD (alternate wetting and drying).
+An interactive dashboard on how Indian governments pay farmers to change the way they grow rice. It covers 122 central and state schemes, what published studies say about farmer income and methane, carbon credits, and the cost of a state payment for AWD (alternate wetting and drying).
 
 **Main finding:** of the 122 schemes reviewed, none pays farmers a fixed cash amount for AWD.
 
 **[Open the live dashboard](https://mayankmajoka2000-tech.github.io/rice-transition-money-map/)**, or download `index.html` and open it in a browser. Nothing needs installing.
 
-The income gap and carbon income figures come from a separate research study and are illustrative. They are not official rates.
+Figures come from government tables or published studies, with a link beside each. What no source can prove, such as a target or a payment rate, is marked as your choice.
 
 ## What it does
 
@@ -17,9 +17,9 @@ The income gap and carbon income figures come from a separate research study and
 | Compare states | Put three states side by side and see gaps across all 36 |
 | Design a policy | Cost a state AWD payment, estimate the methane cut and download a policy brief |
 | Plan a programme | Work out what an NGO or funder must pay on top of schemes and carbon |
-| Carbon and income | See how five kinds of support fill the income gap, year by year |
+| Evidence and income | Compare studies on income, methane and yield, and see how support measures up to a surveyed loss |
 | All schemes | Search and download the full list |
-| Verify | Record checks on the 41 schemes that still need one |
+| Verify | Record checks on the 42 schemes that still need one |
 
 Verify saves shared entries only in the Claude artifact version. On the live link and in this file it shows the list, but nothing can be saved.
 
@@ -32,6 +32,8 @@ Each one is a commit, so `git log` shows how the dashboard grew.
 3. **Team checks:** the Verify tab
 4. **Policy:** AWD payment designer, policy brief, government data on groundwater, irrigation, rice area and MSP, and the official carbon rule
 
+5. **Evidence:** illustrative figures replaced by published studies and official values; season length corrected from 120 to 112 days
+
 `archive/schemes-only.html` is an early copy without the study's figures.
 
 ## Data
@@ -40,6 +42,7 @@ Each one is a commit, so `git log` shows how the dashboard grew.
 |---|---|
 | `data/schemes.csv` | The 122 schemes with rates, eligibility, proof grade and source links |
 | `data/state_context.csv` | Rice area, irrigation and groundwater for 36 states and UTs |
+| `data/evidence.csv` | The 17 rules and studies used, what each found, and whether it was read in full |
 | `data/updates.json` | Corrections made after the workbook, applied during the build |
 | `data/base.json` | Everything the page reads, including state outlines |
 
@@ -53,14 +56,19 @@ Sources added on 22 December 2026:
 - [Paddy MSP 2026-27](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260617&reg=3&lang=1), PIB
 - [Punjab Budget 2026-27 analysis](https://prsindia.org/budgets/states/punjab-budget-analysis-2026-27), PRS
 
+- [IPCC 2019 Refinement, rice defaults](https://www.ipcc-nggip.iges.or.jp/public/2019rf/pdf/4_Volume4/19R_V4_Ch05_Cropland.pdf), tables 5.11 and 5.11A. Read through search extracts, because the site blocks scripts
+- [FBIL dollar rate](https://www.nseindia.in/report-detail/rbi-reference-rate-statistics), 21 December 2026: ₹92.3532
+
 ## Limits
 
 - It is a snapshot from December 2026, not a live feed.
-- 41 of the 122 schemes still have something to verify.
+- 42 of the 122 schemes still have something to verify.
 - Rice area was found for 13 states. For the rest, enter it by hand in the policy tab.
-- The ₹1,500 payment, ₹500 check cost, income losses, credit price and power saving are assumptions. Replace them with local data.
+- Targets, payment, checking cost and power saving are choices. The ₹1,500 payment copies Punjab's direct seeding rate; the last two start at zero because no official figure was found.
+- The US$6.34 credit price is a reported 2024 world average, taken from secondary market reports. India has no official rice credit price.
+- Studies disagree on income. The planner starts from the one that gives a rupee loss for paddy, a survey of 600 farmers in two districts.
+- Twelve of the 17 sources were read as abstracts only; `data/evidence.csv` says which.
 - Methane uses default factors and assumes fields are flooded all season today. Real projects must measure.
-- The study's carbon figures use a methane warming value of 28. The policy tab uses 29.8, as the official rule does.
 - Whether a farmer can take two schemes together was not checked.
 - State outlines are simplified, not for legal use, and their licence was not checked. Check it before reusing them.
 

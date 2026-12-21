@@ -6,5 +6,39 @@
   "add": [
    "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU312_bt0XD3.pdf"
   ]
+ },
+ "S9": {
+  "drop": [
+   "https://diragri.assam.gov.in/schemes/mukhya-mantri-krishi-sa-sajuli-yozana"
+  ],
+  "w": "The Governor's address says the scheme 'will provide' Rs 11,000. Check the order for the start date. One official link used earlier no longer opened on 22 Dec 2026 and was removed."
+ },
+ "S30": {
+  "drop": [
+   "https://cms.neva.gov.in/NeVA/HR/FileStructure/PaperLaid/14/18/14_18_S_3667_1SUP.docx"
+  ],
+  "w": "No payment for AWD. The Rs 6,000 step-up and Rs 40,000 machine subsidy are from news only; amounts for years 2-4 not published. Payment only after field check. One official link used earlier no longer opened on 22 Dec 2026 and was removed."
+ },
+ "S32": {
+  "drop": [
+   "https://cms.neva.gov.in/NeVA/HR/FileStructure/PaperLaid/14/18/14_18_S_3667_1SUP.docx"
+  ],
+  "w": "Small one-time support; no per-acre transition payment. One official link used earlier no longer opened on 22 Dec 2026 and was removed."
+ },
+ "S42": {
+  "drop": [
+   "https://agriexchange.apeda.gov.in/news/NewsSearch.aspx?newsid=48522"
+  ],
+  "w": "Source is the 2023-24 budget announcement on the APEDA site. Ask: Registrar of Cooperative Societies, Bengaluru. One official link used earlier no longer opened on 22 Dec 2026 and was removed."
+ },
+ "S43": {
+  "drop": [
+   "https://keralacm.gov.in/?p=3406"
+  ],
+  "w": "Paid through bank loan (PRS); delays in past years. Not linked to organic or AWD. Ask: Food & Civil Supplies Dept / Supplyco Paddy Marketing Officer. One official link used earlier no longer opened on 22 Dec 2026 and was removed."
+ },
+ "S5": {
+  "q": "v",
+  "w": "Demonstration scale only. The only source is the research institute that runs the project; no government page was found."
  }
 }
