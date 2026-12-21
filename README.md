@@ -6,7 +6,7 @@ An interactive dashboard on how Indian governments pay farmers to change the way
 
 Open `index.html` in a browser. Nothing needs installing.
 
-> **Keep this repository private for now.** The income gap and carbon figures come from a research study. Get the study owner's permission before making this public or sharing it.
+The income gap and carbon income figures come from a separate research study and are illustrative. They are not official rates.
 
 ## What it does
 
@@ -62,7 +62,7 @@ Sources added on 22 December 2026:
 - Methane uses default factors and assumes fields are flooded all season today. Real projects must measure.
 - The study's carbon figures use a methane warming value of 28. The policy tab uses 29.8, as the official rule does.
 - Whether a farmer can take two schemes together was not checked.
-- The licence of the state outlines was not checked. Do that before publishing.
+- State outlines are simplified, not for legal use, and their licence was not checked. Check it before reusing them.
 
 ## Rebuild
 
