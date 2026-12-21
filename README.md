@@ -12,7 +12,7 @@ Figures come from government tables or published studies, with a link beside eac
 
 | Tab | Use it to |
 |---|---|
-| Overview | See schemes by state on a map, cash rates by practice, and how well each scheme is proven |
+| Overview | Click a state on the map to open its full profile beside it, switch between nine map layers, see cash rates by practice, and how well each scheme is proven |
 | Find schemes | Enter a state, land size and practice to get yearly cash, documents and where to apply |
 | Compare states | Put three states side by side and see gaps across all 36 |
 | Design a policy | Cost a state AWD payment, estimate the methane cut and download a policy brief |
@@ -33,6 +33,7 @@ Each one is a commit, so `git log` shows how the dashboard grew.
 4. **Policy:** AWD payment designer, policy brief, government data on groundwater, irrigation, rice area and MSP, and the official carbon rule
 
 5. **Evidence:** illustrative figures replaced by published studies and official values; season length corrected from 120 to 112 days
+6. **State explorer:** zoomable map, side panel for each state, water and farmer layers, new look
 
 `archive/schemes-only.html` is an early copy without the study's figures.
 
